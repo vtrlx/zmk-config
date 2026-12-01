@@ -64,7 +64,7 @@
 				&kp H &lt BRACKETS J &lt ARROWS K &lt FUNCTIONS L &mt LSHFT SEMI
 			&kp Z &mt LCTRL X &mt LALT C &mt RALT V &kp B
 				&kp N &mt RALT M &mt LALT COMMA &mt LCTRL DOT &kp FSLH
-					&none &mo ADJUST &kp SPACE &none
+					&mo ADJUST &kp BSPC &kp SPACE &mo ADJUST
 			>;
 		};
 
