@@ -143,11 +143,11 @@
 		adjust {
 			bindings = <
 			&bootloader &sys_reset &trans &trans &bt BT_SEL 0
-				&trans &trans &trans &sys_reset &bootloader
+				&bt BT_SEL 3 &trans &trans &sys_reset &bootloader
 			&kp CAPS &caps_word &trans &kp LGUI &bt BT_SEL 1
-				&trans &kp LGUI &trans &caps_word &kp CAPS
+				&bt BT_SEL 4 &kp LGUI &trans &caps_word &kp CAPS
 			&soft_off &kp RCTRL &kp RALT &bt BT_CLR &bt BT_SEL 2
-				&trans &trans &kp RALT &kp RCTRL &soft_off
+				&bt BT_SEL 5 &trans &kp RALT &kp RCTRL &soft_off
 					&none &none &none &none
 			>;
 		};
