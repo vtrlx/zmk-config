@@ -64,7 +64,7 @@
 				&kp H &lt BRACKETS J &lt ARROWS K &lt FUNCTIONS L &mt LSHFT SEMI
 			&kp Z &mt LCTRL X &mt LALT C &mt RALT V &kp B
 				&kp N &mt RALT M &mt LALT COMMA &mt LCTRL DOT &kp FSLH
-					&mo ADJUST &kp BSPC &kp SPACE &mo ADJUST
+					&mo ADJUST &kp TAB &kp SPACE &mo ADJUST
 			>;
 		};
 
@@ -87,7 +87,7 @@
 			&kp CARET &kp STAR &kp AMPS &none &trans
 				&kp HASH &kp TILDE &kp BSLH &kp DQT &kp DLLR
 			&trans &trans &trans &trans &trans
-				&trans &kp MINUS &kp FSLH &kp GRAVE &trans
+				&trans &kp MINUS &kp QMARK &kp GRAVE &kp FSLH
 					&trans &trans &trans &trans
 			>;
 		};
