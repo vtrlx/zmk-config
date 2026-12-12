@@ -58,7 +58,7 @@
 			&kp Q &kp W &kp E &kp R &kp T
 				&kp Y &kp U &kp I &kp O &kp P
 			&mt LSHFT A &lt NUMBERS S &lt SYMBOLS D &mt LGUI F &kp G
-				&kp H &mt LGUI J &lt ARROWS K &mt FUNCTIONS L &mt LSHFT SEMI
+				&kp H &mt LGUI J &lt ARROWS K &lt FUNCTIONS L &mt LSHFT SEMI
 			&kp Z &mt LCTRL X &mt LALT C &mt RALT V &kp B
 				&kp N &mt RALT M &mt LALT COMMA &mt LCTRL DOT &kp FSLH
 					&mo ADJUST &kp TAB &kp SPACE &mo ADJUST
