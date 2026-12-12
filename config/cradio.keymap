@@ -70,7 +70,7 @@
 		symbols {
 			bindings = <
 			&none &none &none &none &none
-				&kp GRAVE &kp APOS &kp LBKT &kp RBKT &kp BSLH
+				&kp GRAVE &kp SQT &kp LBKT &kp RBKT &kp BSLH
 			&kp LSHFT &none &none &kp LGUI &none
 				&kp BSPC &kp ENTER &kp TAB &caps_word &kp CAPS
 			&none &kp LCTRL &kp LALT &kp RALT &none
@@ -110,7 +110,7 @@
 			&kp LSHFT &none &none &kp LGUI &none
 				&kp N6 &kp N7 &kp N8 &kp N9 &kp N0
 			&none &kp LCTRL &kp LALT &kp RALT &none
-				&kp MINS &kp EQL &trans &trans &trans
+				&kp MINUS &kp EQL &trans &trans &trans
 					&trans &trans &trans &trans
 			>;
 		};
