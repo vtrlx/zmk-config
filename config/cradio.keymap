@@ -52,42 +52,29 @@
 */
 
 / {
-	/* A keymap ressembling Pierre Chevalier's default for Ferris, but with the numbers, functions, arrows, and mousekey layers on opposite sides from where they "should" be. Most of the ViM-specific features are removed, and some necessary functions for Bluetooth are added. */
-
+	/* A keymap with fewer layers. Less dancing around than Chevalier's layout. */
 	keymap {
 		compatible = "zmk,keymap";
 		qwerty {
 			bindings = <
 			&kp Q &kp W &kp E &kp R &kp T
 				&kp Y &kp U &kp I &kp O &kp P
-			&mt LSHFT A &lt NUMBERS S &lt CONTROLS D &lt SYMBOLS F &kp G
-				&kp H &lt BRACKETS J &lt ARROWS K &lt FUNCTIONS L &mt LSHFT SEMI
+			&mt LSHFT A &lt NUMBERS S &lt SYMBOLS D &mt LGUI F &kp G
+				&kp H &mt LGUI J &lt ARROWS K &mt FUNCTIONS L &mt LSHFT SEMI
 			&kp Z &mt LCTRL X &mt LALT C &mt RALT V &kp B
 				&kp N &mt RALT M &mt LALT COMMA &mt LCTRL DOT &kp FSLH
 					&mo ADJUST &kp TAB &kp SPACE &mo ADJUST
 			>;
 		};
 
-		brackets {
-			bindings = <
-			&trans &kp COLON &kp LT &kp GT &kp SEMI
-				&trans &trans &trans &trans &trans
-			&kp LBRC &kp RBRC &kp LPAR &kp RPAR &kp AT
-				&trans &none &kp EQUAL &kp PLUS &kp PRCNT
-			&trans &kp EXCL &kp LBKT &kp RBKT &trans
-				&trans &trans &trans &trans &trans
-					&trans &trans &trans &trans
-			>;
-		};
-
 		symbols {
 			bindings = <
-			&trans &trans &trans &trans &trans
-				&trans &kp UNDER &kp PIPE &kp SQT &trans
-			&kp CARET &kp STAR &kp AMPS &none &trans
-				&kp HASH &kp TILDE &kp BSLH &kp DQT &kp DLLR
-			&trans &trans &trans &trans &trans
-				&trans &kp MINUS &kp QMARK &kp GRAVE &kp FSLH
+			&none &none &none &none &none
+				&kp GRAVE &kp APOS &kp LBKT &kp RBKT &kp BSLH
+			&kp LSHFT &none &none &kp LGUI &none
+				&kp BSPC &kp ENTER &kp TAB &caps_word &kp CAPS
+			&none &kp LCTRL &kp LALT &kp RALT &none
+				&kp DEL &kp ESC &kp DOT &kp COMMA &kp FSLH
 					&trans &trans &trans &trans
 			>;
 		};
@@ -95,35 +82,23 @@
 		arrows {
 			bindings = <
 			&none &kp PG_UP &kp UP &kp PG_DN &kp PSCRN
-				&trans &trans &trans &trans &trans
+				&none &none &none &none &none
 			&kp HOME &kp LEFT &kp DOWN &kp RIGHT &kp END
-				&trans &kp LGUI &none &trans &kp LSHFT
-			&trans &kp C_VOL_DN &kp C_MUTE &kp C_VOL_UP &trans
-				&trans &trans &kp LALT &kp LCTRL &trans
-					&trans &trans &trans &trans
-			>;
-		};
-
-		controls {
-			bindings = <
-			&trans &trans &trans &trans &trans
-				&trans &kp ESC &kp TAB &kp INS &kp DEL
-			&kp LSHFT &trans &none &kp LGUI &trans
-				&kp BSPC &kp ENTER &trans &caps_word &kp CAPS
-			&trans &kp LCTRL &kp LALT &trans &trans
-				&trans &kp C_PREV &kp C_PP &kp C_NEXT &trans
+				&none &kp LGUI &none &none &kp LSHFT
+			&none &kp C_VOL_DN &kp C_MUTE &kp C_VOL_UP &trans
+				&none &kp RALT &kp LALT &kp LCTRL &none
 					&trans &trans &trans &trans
 			>;
 		};
 
 		functions {
 			bindings = <
-			&kp F9 &kp F10 &kp F11 &kp F12 &trans
-				&trans &trans &trans &trans &trans
-			&kp F5 &kp F6 &kp F7 &kp F8 &trans
-				&trans &trans &trans &none &kp LSHFT
-			&kp F1 &kp F2 &kp F3 &kp F4 &trans
-				&trans &trans &kp LALT &kp LCTRL &trans
+			&kp F9 &kp F10 &kp F11 &kp F12 &none
+				&none &none &none &none &none
+			&kp F5 &kp F6 &kp F7 &kp F8 &none
+				&none &kp LGUI &none &none &kp LSHFT
+			&kp F1 &kp F2 &kp F3 &kp F4 &none
+				&none &kp RALT &kp LALT &kp LCTRL &none
 					&trans &trans &trans &trans
 			>;
 		};
@@ -131,23 +106,23 @@
 		numbers {
 			bindings = <
 			&trans &trans &trans &trans &trans
-				&kp FSLH &kp N7 &kp N8 &kp N9 &kp MINUS
-			&kp LSHFT &none &trans &trans &trans
-				&kp STAR &kp N4 &kp N5 &kp N6 &kp PLUS
-			&trans &kp LCTRL &kp LALT &trans &trans
-				&kp COMMA &kp N1 &kp N2 &kp N3 &kp ENTER
-					&trans &trans &lt ADJUST N0 &kp DOT
+				&kp N1 &kp N2 &kp N3 &kp N4 &kp N5
+			&kp LSHFT &none &none &kp LGUI &none
+				&kp N6 &kp N7 &kp N8 &kp N9 &kp N0
+			&none &kp LCTRL &kp LALT &kp RALT &none
+				&kp MINS &kp EQL &trans &trans &trans
+					&trans &trans &trans &trans
 			>;
 		};
 
 		adjust {
 			bindings = <
-			&bootloader &sys_reset &trans &trans &bt BT_SEL 0
-				&bt BT_SEL 3 &trans &trans &sys_reset &bootloader
-			&kp CAPS &caps_word &trans &kp LGUI &bt BT_SEL 1
-				&bt BT_SEL 4 &kp LGUI &trans &caps_word &kp CAPS
-			&soft_off &kp RCTRL &kp RALT &bt BT_CLR &bt BT_SEL 2
-				&bt BT_SEL 5 &trans &kp RALT &kp RCTRL &soft_off
+			&bootloader &sys_reset &none &none &bt BT_SEL 0
+				&bt BT_SEL 3 &none &none &sys_reset &bootloader
+			&kp CAPS &caps_word &none &none &bt BT_SEL 1
+				&bt BT_SEL 4 &none &none &caps_word &kp CAPS
+			&soft_off &none &none &bt BT_CLR &bt BT_SEL 2
+				&bt BT_SEL 5 &kp C_PREV &kp C_PP &kp C_NEXT &soft_off
 					&none &none &none &none
 			>;
 		};
