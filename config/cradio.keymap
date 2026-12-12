@@ -5,13 +5,11 @@
 #include <dt-bindings/zmk/keys.h>
 #include <dt-bindings/zmk/bt.h>
 
-#define BRACKETS 1
-#define SYMBOLS 2
-#define ARROWS 3
-#define CONTROLS 4
-#define FUNCTIONS 5
-#define NUMBERS 6
-#define ADJUST 7
+#define SYMBOLS 1
+#define ARROWS 2
+#define FUNCTIONS 3
+#define NUMBERS 4
+#define ADJUST 5
 
 &caps_word {
 	continue-list = <
