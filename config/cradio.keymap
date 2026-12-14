@@ -59,31 +59,31 @@
 				&kp Y &kp U &kp I &kp O &kp P
 			&mt LSHFT A &lt NUMBERS S &lt SYMBOLS D &mt LGUI F &kp G
 				&kp H &mt LGUI J &lt ARROWS K &lt FUNCTIONS L &mt LSHFT SEMI
-			&kp Z &mt LCTRL X &mt LALT C &mt RALT V &kp B
-				&kp N &mt RALT M &mt LALT COMMA &mt LCTRL DOT &kp FSLH
-					&mo ADJUST &kp TAB &kp SPACE &mo ADJUST
+			&lt ADJUST Z &mt LCTRL X &mt LALT C &mt RALT V &kp B
+				&kp N &mt RALT M &mt LALT COMMA &mt LCTRL DOT &lt ADJUST FSLH
+					&kp BSPC &kp ENTER &kp SPACE &kp TAB
 			>;
 		};
 
 		symbols {
 			bindings = <
 			&none &none &none &none &none
-				&kp GRAVE &kp SQT &kp LBKT &kp RBKT &kp BSLH
+				&none &none &kp LBKT &kp RBKT &kp BSLH
 			&kp LSHFT &none &none &kp LGUI &none
-				&kp BSPC &kp ENTER &kp ESC &caps_word &kp CAPS
+				&none &kp SQT &kp GRAVE &caps_word &kp CAPS
 			&none &kp LCTRL &kp LALT &kp RALT &none
-				&kp INS &kp DEL &kp COMMA &kp DOT &kp FSLH
+				&none &none &kp COMMA &kp DOT &kp FSLH
 					&trans &trans &trans &trans
 			>;
 		};
 
 		arrows {
 			bindings = <
-			&none &kp PG_UP &kp UP &kp PG_DN &kp PSCRN
+			&kp ESC &kp PG_UP &kp UP &kp PG_DN &kp PSCRN
 				&none &none &none &none &none
 			&kp HOME &kp LEFT &kp DOWN &kp RIGHT &kp END
 				&none &kp LGUI &none &none &kp LSHFT
-			&none &kp C_VOL_DN &kp C_MUTE &kp C_VOL_UP &trans
+			&kp INS &kp C_VOL_DN &kp C_MUTE &kp C_VOL_UP &kp DEL
 				&none &kp RALT &kp LALT &kp LCTRL &none
 					&trans &trans &trans &trans
 			>;
@@ -115,12 +115,12 @@
 
 		adjust {
 			bindings = <
-			&bootloader &sys_reset &none &none &bt BT_SEL 0
-				&bt BT_SEL 3 &none &none &sys_reset &bootloader
+			&bootloader &sys_reset &soft_off &none &bt BT_SEL 0
+				&bt BT_SEL 3 &none &soft_off &sys_reset &bootloader
 			&kp CAPS &caps_word &none &none &bt BT_SEL 1
 				&bt BT_SEL 4 &none &none &caps_word &kp CAPS
-			&soft_off &none &none &bt BT_CLR &bt BT_SEL 2
-				&bt BT_SEL 5 &kp C_PREV &kp C_PP &kp C_NEXT &soft_off
+			&none &none &none &bt BT_CLR &bt BT_SEL 2
+				&bt BT_SEL 5 &kp C_PREV &kp C_PP &kp C_NEXT &none
 					&none &none &none &none
 			>;
 		};
