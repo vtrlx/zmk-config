@@ -70,9 +70,9 @@
 			&none &none &none &none &none
 				&kp GRAVE &kp SQT &kp LBKT &kp RBKT &kp BSLH
 			&kp LSHFT &none &none &kp LGUI &none
-				&kp BSPC &kp ENTER &kp TAB &caps_word &kp CAPS
+				&kp BSPC &kp ENTER &kp ESC &caps_word &kp CAPS
 			&none &kp LCTRL &kp LALT &kp RALT &none
-				&kp DEL &kp ESC &kp COMMA &kp DOT &kp FSLH
+				&kp INS &kp DEL &kp COMMA &kp DOT &kp FSLH
 					&trans &trans &trans &trans
 			>;
 		};
